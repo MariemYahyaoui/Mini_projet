@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sommaire - Voitures de F1 Iconiques</title>
+    <link rel="stylesheet" href=D:\html\Mini_project\style.css>
+    <link rel="icon" href="https://placehold.co/16x16/000000/ffffff?text=F1">
+    <style>
+        .intro-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .fiche-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .fiche-list li {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 100%;
+            max-width: 250px;
+            transition: transform 0.3s ease;
+        }
+        .fiche-list li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        .fiche-list a {
+            text-decoration: none;
+            color: var(--couleur-texte);
+            font-weight: bold;
+            display: block;
+        }
+        .fiche-list p {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .fiche-list li {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="intro-container">
+        <header>
+            <h1 style="color: var(--couleur-primaire); border-bottom: 3px solid var(--couleur-primaire); padding-bottom: 10px;">
+                Les Monoplaces de Légende en Formule 1
+            </h1>
+        </header>
+
+        <main>
+            <section class="introduction">
+                <h2>Introduction</h2>
+                <p>Bienvenue sur ce mini-site dédié aux machines les plus emblématiques qui ont marqué l'histoire du sport automobile. La Formule 1 est un mélange de performance brute, d'innovation technique et d'histoire. Nous vous proposons d'explorer trois fiches techniques détaillées de monoplaces qui, chacune à son époque, ont établi de nouveaux standards et dominé leur saison.</p>
+                <p>Chaque fiche technique a été structurée de manière identique afin de faciliter la comparaison et de mettre en évidence les spécificités qui ont fait la légende de ces voitures : la performance du V10 Ferrari, la domination du V6 Turbo Honda ou l'avance technologique du V10 Renault-Williams.</p>
+            </section>
+
+            <section>
+                <h2>Découvrez nos Fiches Techniques</h2>
+                <ul class="fiche-list">
+                    <li>
+                        <a href="html/f2004.html">
+                            <h3>Ferrari F2004</h3>
+                            <p>L'apogée de l'ère Michael Schumacher et de la fiabilité italienne.</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="html/mp4-4.html">
+                            <h3>McLaren MP4/4</h3>
+                            <p>La monoplace la plus dominante de l'histoire (15 victoires sur 16 en 1988).</p>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="html/fw14b.html">
+                            <h3>Williams FW14B</h3>
+                            <p>La bête technologique qui a introduit les suspensions actives en F1.</p>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+
+       
+    </div>
+</body>
+</html>

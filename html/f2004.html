@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari F2004 - Fiche Technique</title>
+    <link rel="stylesheet" href="D:\html\Mini_project\style.css">
+    <link rel="icon" href="https://placehold.co/16x16/E30022/ffffff?text=F1">
+</head>
+<body>
+    <header>
+        <h1>Ferrari F2004 (2004)</h1>
+        <nav>
+            <a href="../index.html">← Retour au Sommaire</a>
+        </nav>
+    </header>
+
+    <main class="fiche-technique">
+        <section class="introduction">
+            <h2>L'apogée de l'ère Schumacher</h2>
+            <p>La Ferrari F2004 est sans conteste l'une des monoplaces les plus dominantes de l'histoire de la Formule 1. Conçue par Rory Byrne et Ross Brawn, elle a permis à Michael Schumacher de remporter son septième et dernier titre mondial, et à Ferrari de décrocher le championnat des constructeurs pour la sixième année consécutive. Elle se distingue par une fiabilité exceptionnelle et une performance aérodynamique redoutable, notamment sur les circuits rapides.</p>
+        </section>
+
+        <section class="galerie">
+            <h2>Photos et Design</h2>
+            
+            <figure class="image-flottante">
+                <img src="D:\html\Mini_project\images\1.jpg" 
+                     alt="Ferrari F2004 en piste">
+                <figcaption>La F2004, voiture championne du monde 2004.</figcaption>
+            </figure>
+
+            <figure class="image-flottante">
+                <img src="D:\html\Mini_project\images\2.jpg"
+                     alt="Détail du nez de la F2004">
+                <figcaption>Détail de l'avant, soulignant l'aérodynamisme.</figcaption>
+            </figure>
+            
+            <div style="clear: both;"></div> 
+        </section>
+
+        <section class="donnees-techniques">
+            <h2>Spécifications Techniques</h2>
+            
+            <table class="fiche-specs">
+                <thead>
+                    <tr>
+                        <th>Caractéristique</th>
+                        <th>Valeur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Moteur</td>
+                        <td>Ferrari Tipo 053, V10 à 90°</td>
+                    </tr>
+                    <tr>
+                        <td>Cylindrée</td>
+                        <td>3.0 L</td>
+                    </tr>
+                    <tr>
+                        <td>Puissance (estimation)</td>
+                        <td>920 ch à 19 000 tr/min</td>
+                    </tr>
+                    <tr>
+                        <td>Châssis</td>
+                        <td>Monocoque en fibre de carbone et nid d'abeille</td>
+                    </tr>
+                    <tr>
+                        <td>Poids (avec pilote)</td>
+                        <td>605 kg</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <button id="toggle-palmares" onclick="togglePalmares()">Afficher/Masquer le Palmarès</button>
+
+            <div id="palmares-section" class="contenu-cache">
+                <h3>Palmarès de la saison 2004</h3>
+                <table class="fiche-palmares">
+                    <thead>
+                        <tr>
+                            <th>Pilote</th>
+                            <th>Victoires</th>
+                            <th>Pôles</th>
+                            <th>Championnat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Michael Schumacher</td>
+                            <td>13</td>
+                            <td>8</td>
+                            <td>Champion du Monde</td>
+                        </tr>
+                        <tr>
+                            <td>Rubens Barrichello</td>
+                            <td>2</td>
+                            <td>4</td>
+                            <td>2ème</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"><strong>Total Constructeurs</strong></td>
+                            <td>Champion du Monde</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+        </section>
+
+        <section class="sources-liens">
+            <h2>Sources et En savoir plus</h2>
+            <p>
+                Informations techniques basées sur des sources spécialisées.
+                Pour plus de détails sur la monoplace : 
+                <a href="https://en.wikipedia.org/wiki/Ferrari_F2004" class="lien-externe" target="_blank">Page Wikipédia de la Ferrari F2004 (Source)</a>.
+            </p>
+        </section>
+    </main>
+
+    
+
+    <script>
+        function togglePalmares() {
+            const section = document.getElementById('palmares-section');
+            const button = document.getElementById('toggle-palmares');
+
+            if (section.classList.contains('contenu-visible')) {
+                section.classList.remove('contenu-visible');
+                section.classList.add('contenu-cache');
+                button.textContent = 'Afficher/Masquer le Palmarès';
+            } else {
+                section.classList.remove('contenu-cache');
+                section.classList.add('contenu-visible');
+                button.textContent = 'Masquer le Palmarès';
+            }
+        }
+    </script>
+</body>
+</html>

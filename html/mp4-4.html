@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McLaren MP4/4 - Fiche Technique</title>
+    <link rel="stylesheet" href="D:\html\Mini_project\style.css">
+    <link rel="icon" href="https://placehold.co/16x16/FF8700/000000?text=F1">
+</head>
+<body>
+    <header>
+        <h1>McLaren MP4/4 (1988)</h1>
+        <nav>
+            <a href="../index.html">← Retour au Sommaire</a>
+        </nav>
+    </header>
+
+    <main class="fiche-technique">
+        <section class="introduction">
+            <h2>La machine à gagner de Senna et Prost</h2>
+            <p>La McLaren MP4/4 est la monoplace détenant le record de pourcentage de victoires en une saison de Formule 1 (15 victoires sur 16 courses en 1988). Conçue par Gordon Murray et Steve Nichols, elle a été pilotée par le duo légendaire Ayrton Senna et Alain Prost. Son secret réside dans sa conception extrêmement basse et son moteur Honda V6 turbo puissant et fiable, bien adapté à la réglementation de l'époque.</p>
+        </section>
+
+        <section class="galerie">
+            <h2>Photos et Design</h2>
+            
+            <figure class="image-flottante">
+                <img src="D:\html\Mini_project\images\4.jpg"
+                     onerror="this.onerror=null; this.src='';"
+                     alt="McLaren MP4/4 en piste">
+                <figcaption>Ayrton Senna au volant de la MP4/4 en 1988.</figcaption>
+            </figure>
+
+            <figure class="image-flottante">
+                <img src="D:\html\Mini_project\images\3.jpg"
+                    >
+                <figcaption>La célèbre livrée rouge et blanc de la MP4/4.</figcaption>
+            </figure>
+            
+            <div style="clear: both;"></div>
+        </section>
+
+        <section class="donnees-techniques">
+            <h2>Spécifications Techniques</h2>
+            
+            <table class="fiche-specs">
+                <thead>
+                    <tr>
+                        <th>Caractéristique</th>
+                        <th>Valeur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Moteur</td>
+                        <td>Honda RA168E, V6 bi-turbo à 80°</td>
+                    </tr>
+                    <tr>
+                        <td>Cylindrée</td>
+                        <td>1.5 L</td>
+                    </tr>
+                    <tr>
+                        <td>Puissance (estimation)</td>
+                        <td>650 ch (en course) à 12 500 tr/min</td>
+                    </tr>
+                    <tr>
+                        <td>Châssis</td>
+                        <td>Monocoque en fibre de carbone</td>
+                    </tr>
+                    <tr>
+                        <td>Poids (avec pilote)</td>
+                        <td>540 kg</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <button id="toggle-palmares" onclick="togglePalmares()">Afficher/Masquer le Palmarès</button>
+
+            <div id="palmares-section" class="contenu-cache">
+                <h3>Palmarès de la saison 1988</h3>
+                <table class="fiche-palmares">
+                    <thead>
+                        <tr>
+                            <th>Pilote</th>
+                            <th>Victoires</th>
+                            <th>Pôles</th>
+                            <th>Championnat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ayrton Senna</td>
+                            <td>8</td>
+                            <td>13</td>
+                            <td>Champion du Monde</td>
+                        </tr>
+                        <tr>
+                            <td>Alain Prost</td>
+                            <td>7</td>
+                            <td>2</td>
+                            <td>2ème</td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"><strong>Total Constructeurs</strong></td>
+                            <td>Champion du Monde</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+        </section>
+
+        <section class="sources-liens">
+            <h2>Sources et En savoir plus</h2>
+            <p>
+                Informations techniques basées sur des sources spécialisées.
+                Pour plus de détails sur la monoplace : 
+                <a href="https://en.wikipedia.org/wiki/McLaren_MP4/4" class="lien-externe" target="_blank">Page Wikipédia de la McLaren MP4/4 (Source)</a>.
+            </p>
+        </section>
+    </main>
+
+    
+
+    <script>
+        function togglePalmares() {
+            const section = document.getElementById('palmares-section');
+            const button = document.getElementById('toggle-palmares');
+
+            if (section.classList.contains('contenu-visible')) {
+                section.classList.remove('contenu-visible');
+                section.classList.add('contenu-cache');
+                button.textContent = 'Afficher/Masquer le Palmarès';
+            } else {
+                section.classList.remove('contenu-cache');
+                section.classList.add('contenu-visible');
+                button.textContent = 'Masquer le Palmarès';
+            }
+        }
+    </script>
+</body>
+</html>
